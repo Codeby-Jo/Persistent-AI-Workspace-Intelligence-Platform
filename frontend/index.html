@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WorkspaceAI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🧠 WorkspaceAI
+        </div>
+
+        <div class="nav-links">
+            <a href="#">Platform</a>
+            <a href="#">Features</a>
+            <a href="#">Intelligence</a>
+            <a href="#">Enterprise</a>
+        </div>
+
+        <button class="launch-btn">
+            Launch Workspace
+        </button>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Persistent Workspace Intelligence
+            </h1>
+
+            <p>
+                AI-powered operational intelligence platform for engineering,
+                HR, meetings, risks, dependencies, and organizational memory.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button class="primary-btn">
+                    🚀 Start Intelligence
+                </button>
+
+                <button class="secondary-btn">
+                    🧠 AI Overview
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LIVE STATUS -->
+
+    <section class="status-bar">
+
+        <div class="status-item">
+            🟢 AI Brain Active
+        </div>
+
+        <div class="status-item">
+            ⚡ Live Sync Running
+        </div>
+
+        <div class="status-item">
+            📡 Workspace Connected
+        </div>
+
+        <div class="status-item">
+            🧠 Organization Memory Enabled
+        </div>
+
+    </section>
+
+    <!-- MAIN GRID -->
+
+    <section class="dashboard-grid">
+
+        <!-- LIVE FEED -->
+
+        <div class="panel">
+
+            <h2>📡 Live Workspace Feed</h2>
+
+            <textarea
+                id="activityInput"
+                placeholder="Enter live workspace activity..."></textarea>
+
+            <button onclick="updateWorkspace()">
+                Update Workspace
+            </button>
+
+            <div id="activityFeed"></div>
+
+        </div>
+
+        <!-- AI ASSISTANT -->
+
+        <div class="panel">
+
+            <h2>🧠 AI Workspace Assistant</h2>
+
+            <input
+                type="text"
+                id="questionInput"
+                placeholder="Ask AI about operational intelligence...">
+
+            <button onclick="askAI()">
+                Ask AI
+            </button>
+
+            <div id="aiResponse"></div>
+
+        </div>
+
+        <!-- CONTEXT -->
+
+        <div class="panel">
+
+            <h2>🏢 Organization Context</h2>
+
+            <button onclick="loadWorkspaceContext()">
+                Refresh Context
+            </button>
+
+            <div id="contextOutput"></div>
+
+        </div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="features">
+
+        <div class="feature-card">
+            <h3>🧠 Organization Memory</h3>
+            <p>
+                Persistent AI memory across engineering, HR,
+                meetings, marketing, and operations.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <h3>⚠ Risk Intelligence</h3>
+            <p>
+                Detect blockers, escalations,
+                deadline risks, and production failures.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <h3>🔗 Dependency Tracking</h3>
+            <p>
+                AI-powered team dependency intelligence
+                across organization workflows.
+            </p>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
